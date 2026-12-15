@@ -120,7 +120,7 @@ REPORT_START_YEAR = 2025
 # a lead from a frozen month that later becomes a sale, gets qualified, or
 # changes owner will NOT update in the sheet until the next full refresh.
 FREEZE_HISTORICAL_MONTHS = True
-REFRESH_TRAILING_MONTHS = 1   # 0 = current month only; 1 = also last month
+REFRESH_TRAILING_MONTHS = 0   # 0 = current month only; 1 = also last month
 TIMEZONE = "America/New_York"
 CREATE_DATE_PROPERTY = "leconnex_create_date"
 
